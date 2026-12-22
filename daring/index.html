@@ -426,5 +426,6 @@ fetch("extra.json", {cache: "no-store"}).then(r => r.ok ? r.json() : []).then(ar
 
 <script>window.PEDIDO = {proveedor: "Daring", filas: () => lines().map(l => ({codigo: l.code || "", producto: l.n, presentacion: "", cantidad: l.q}))};</script>
 <script src="../lib/pedido-export.js"></script>
+<script src="../lib/nav.js"></script>
 </body>
 </html>

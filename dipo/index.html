@@ -283,5 +283,6 @@ chips(); render(); loadPhotos();
 <script src="../lib/pedido-export.js"></script>
 <script>window.EXTRA = {clave: "dipo-extra-v1", categorias: () => BRANDS.filter(c => c !== "Todas"), agregarCategoria: c => BRANDS.push(c), refrescar: () => { chips(); render(); }, quitar: id => { const k = ITEMS.findIndex(i => i.id === id); if (k >= 0) ITEMS.splice(k, 1); delete byId[id]; delete order[id]; try { localStorage.setItem(KEY, JSON.stringify(order)); } catch (e) {} render(); }, aItem: e => { const it = {id: e.id, pg: null, sap: e.code || "", n: e.n + (e.pres ? " " + e.pres : ""), c: e.c, x: true}; ITEMS.push(it); byId[e.id] = it; }};</script>
 <script src="../lib/agregar-productos.js"></script>
+<script src="../lib/nav.js"></script>
 </body>
 </html>

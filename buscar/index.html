@@ -96,4 +96,5 @@ function run(){
 let tm;$("#q").addEventListener("input",()=>{clearTimeout(tm);tm=setTimeout(()=>{run();const u=new URL(location);u.searchParams.set("q",$("#q").value);history.replaceState(null,"",u)},150)});
 init().catch(e=>{$("#st").textContent="No se pudieron cargar los catálogos. Abre esta página desde la dirección de GitHub."});
 </script>
+<script src="../lib/nav.js"></script>
 </body></html>
